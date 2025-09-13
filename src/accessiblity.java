@@ -30,4 +30,22 @@ public class accessiblity {
             System.out.println("Your account balance is invalid");
         }
     }
+
+    protected  void applyInt(double rate) {
+        if(rate > balance) {
+            balance += balance * rate/100;
+            System.out.println("Your new balance is " + balance);
+        }
+        else {
+            System.out.println("Your account balance is invalid");
+        }
+    }
+
+    public double Balance() {
+        return balance;
+    }
+
+    private void Transaction(String message){
+        System.out.println("Transaction made is " + message);
+    }
 }
