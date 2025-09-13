@@ -11,4 +11,15 @@ public class keydetails {
         System.out.println("ID is: " + id);
         System.out.println("Balance is: " + balance);
     }
+
+    void withdrawallprocess(int withdrawamount, String id) {
+        if(this.id == id) {
+            if(withdrawamount <= balance) {
+                System.out.println("Process succefully");
+            }
+            else {
+                System.out.println("Process not succefully, cause you don't have enough money");
+            }
+        }
+    }
 }
